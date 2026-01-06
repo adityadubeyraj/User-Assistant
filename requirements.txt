@@ -1,0 +1,18 @@
+# LangGraph ChatGPT Replica - OLLAMA VERSION (100% Local!)
+
+# Core LangGraph and LangChain
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# Ollama Integration (Runs locally, NO API KEY needed!)
+langchain-ollama>=0.1.0
+
+# Web UI
+streamlit>=1.30.0
+
+# Environment management (optional now since no API keys needed)
+python-dotenv>=1.0.0
+
+# Optional but recommended
+colorama>=0.4.6
